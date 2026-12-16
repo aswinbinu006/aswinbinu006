@@ -1,13 +1,24 @@
-# Setup
-1. Back up your existing profile README in aswinbinu006/aswinbinu006.
-2. Extract this ZIP. Copy its contents (including hidden .github and .gitignore) into the root of your existing local profile repository. Do not delete unrelated files. Review README and project descriptions.
-3. Commit and push to the default branch. Example: `git add README.md SETUP.md requirements.txt .gitignore scripts cards .github/workflows/update-profile.yml` then `git commit -m "Install terminal profile V1.1"` and `git push`.
-4. On GitHub, open Actions, enable workflows if prompted, select Update terminal profile, then Run workflow on the default branch. The workflow uses the built-in GITHUB_TOKEN; no personal access token is required for the public data query. Repository or organisation policies may need to permit workflow writes. Branch protection can prevent the bot push.
-5. Wait for the successful run, then refresh your profile. The initial placeholders are replaced with GitHub's actual contribution calendar and the ASCII conversion of your public avatar. The workflow runs daily at 02:17 UTC (07:47 IST), subject to GitHub scheduling delays.
-6. If a run fails, inspect its logs. A failed fetch does not overwrite the published cards. If write access is denied, check Settings > Actions > General and branch rules. Never commit a token.
+# ASWIN.DEV V2.0 · Monochrome Profile
 
-## Notes
-The rolling-year calendar follows GitHub's API visibility and contribution counting rules, not a count of commits alone. Edge months may be partial. Calendar values are published in the repository. Review your GitHub contribution privacy settings before running. Avatar pixels are converted locally by Pillow; the original downloaded avatar is ignored by Git. CSS animations and theme adaptation depend on GitHub/browser SVG rendering. Reduced-motion users receive static cards. Initial SVGs deliberately contain no invented statistics. No third-party statistics service is required.
+This version replaces ten repetitive SVG panels with a single restrained hero, readable Markdown, and an activity visualization that is shown **only after real GitHub data is available**.
 
-## Monochrome theme
-All generated cards use neutral black, grey and white, including adaptive contribution intensity levels.
+## Preview and installation
+
+1. Copy the files into `aswinbinu006/aswinbinu006` on its default branch. Keep existing `scripts/fetch_contributions.py` if it has local changes.
+2. Run `python -m pip install -r requirements.txt`, then `python scripts/render_v2.py` to generate `README.md` plus two hero SVGs. This step does not require an API token.
+3. Commit `README.md`, `README.template.md`, the new assets, `scripts/render_v2.py`, and the updated workflow.
+4. In repository **Settings → Actions → General**, ensure workflow permissions allow write access where GitHub exposes that setting.
+5. Open **Actions → Refresh profile visuals → Run workflow**. The workflow fetches actual rolling-year contribution data using GitHub's built-in `GITHUB_TOKEN`, regenerates the light/dark SVGs, and commits them back to the repository.
+
+The README always has meaningful content even before the first successful workflow run. Unlike V1.1, there is no fake activity graph, `avatar loads on sync`, or `Awaiting first GitHub Actions sync` panel.
+
+## Customization
+
+Edit `README.template.md` for projects, links and bio. Edit `scripts/render_v2.py` for typography, hero layout, ASCII conversion and greyscale palettes. Do **not** edit `README.md` directly; the generator overwrites it from the template. The design uses native GitHub Markdown links for genuinely clickable projects.
+
+## Limitations
+
+* The avatar art is an abstract ASCII graphic until `data/avatar.jpg` is fetched by Actions. It should not be interpreted as a realistic portrait beforehand.
+* The GitHub contribution API represents GitHub's rolling-year contributions and may include activity beyond public commits depending on account settings. The profile only displays the verified values returned by GitHub.
+* GitHub sanitization, email clients and browser settings may limit SVG animations; the static design remains readable.
+* Light/dark variants are selected through GitHub-supported Markdown `<picture>` markup.
