@@ -1,0 +1,96 @@
+                                                                                                                                                                
+                                                                                                                                                                
+                                                                                                                                                                
+                                                                                                                                                                
+                                                                                                                                                                
+                                                                                                                                                                
+                                                                       .:;+:::;+x8MMxx++;;:,:,,:.                                                               
+                                                                    :+ox88MWMWWWW#####WWW###W8x8x+:                                                             
+                                                               .:+o8MW###W##%%%%%%%#WW#WWW##%%###W8+,                                                           
+                                                           .;xMWW##WWMMMW#%%%%@@@%%@%####%#%%%%%##%%#Mx;                                                        
+                                                        ,oM########WWWWWW####%%%%%#######%%%%@%@%%%%%%%WMo                                                      
+                                                      +MW%%WW########WWWWWWW##%%%%%####WW#%%%%@@@@@%%%#WW#W+.                                                   
+                                                    +M##%####WW#######WWWW#################%%%%%@@@@@@%%#%%#W;                                                  
+                                                  .x#########%%%%%%%%%%#####WW#%%%%###%%%%%@@%%%%%@@@@@%%%%%%#M+.                                               
+                                                 ;M##########%%%%%%###WMWWW##%%%%%%%%##%%%%%%%%%%%%@@@@@@@%%%%##M;                                              
+                                                x#%#####%%%%%#WWWWWWWWMW#%%%%%%%%%%%%#%%%%%%%%%%%@%%@@@@@@@@%%%%#Wx+;                                           
+                                               8###########WWWWWWW###W###%%%%%%%%%@@@@%%%%%%%%%%@@@@%@@%%%%%%%#####WMx,                                         
+                                              x#####%%###WWMMW#%%%%%%%%%%%%%%%%%@%@@@@@%%@@@@@@@@@@@%%%@@@%%####%%%#WM;,                                        
+                                            .M%##%%#####%%%%%###%%%%%%%%%%@%%%%@@@@@@@@@@@@@@@@@@@@@@@@%@@@@@%%%%%%%##8:                                        
+                                           .W%%%%%%%%########%@@@@%%%%%%%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%%%%##M.                                       
+                                           M%%%%%%%%####%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%#####WMox.                                       
+                                          ;%%%%%%%%%%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%###WMMM;:;                                       
+                                         ,#%%@%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%##MMWW+,+                                       
+                                         +%@@@%%@@@@@%%%%%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%##W#8;,                                       
+                                        .W%@@%@@@@@@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%#WWWM,                                        
+                                        ;%%@@@@@@@@@@@@@@%%%%%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%##W##+                                        
+                                        ;@@@@@@@@@@@@@@@@@@%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%##%#%%M                                        
+                                        o@@%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%%%%%%#.                                       
+                                        x@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%%%%%%%#####%%%%%@@@@@@@@@@@@@@@@@%@@@%@%M                                        
+                                        +@@@@@@@@@@@@@@@@@@@@@@@@@%%%%%%%%#######WWWWWWWWWW######%%%%@@@@@@@@@@@%@@@@@%8                                        
+                                        +@@@@@@@@@@@@@@@@@@@@@%#WMMMMMMMMWWMWWWMMMMMMMMMMMMWWWWWWW#####%@@@@@@@%%@@@@%%x                                        
+                                        x@@@@@@@@@@@%%@%%%##WM8xxxxxx88888MM888888888MMMMMWWWWWWWWWWWWWW%@@@@@@@@@@@@%%+                                        
+                                        M@@@@@@@@@%#MMMMM8888xxxxxxxxxxxx888xxxx8888MMWW##%%%%%%%#WWWWWW#@@@@@@@@@%@@%#:                                        
+                                        x@@@@@@@%%#M8888888888888888888888xxxxx88MMMW%%@@@@@@@@@@@%#WMMWW%%%@@@@@@@@@@W                                         
+                                        ;@@@@@@@%%#M888xxo88MMWW##%%%#WWMM8xxx88MW##%%@@@%%%%######%#WMMMW#%@@@@@@@@@@8                                         
+                                        ,%@@@@@@%%W8xxxxo8W##%%@@@@@@%%#WWM8xx8MMW#######WWMMMMMMMMWWWM88MMW%@@@@@@@@%+                                         
+                                         #@@@@@@@%MxxxxxM#%#%%######WWWWWM8xx8MMWW#######WWWWWWWWMMMMMM8888MW@@@@@@@@#.                                         
+                                         W@@@@@@@W8xxxxW##WM88MMMW#%%##WWM8xx8MMW#%%%%%#MW%@@@%%###WMMM88888M@@@@@@%@W                                          
+                                         8@@@@@@@MxxxxMWWM888MMW#%@@%@@#MM8xx8MWW#%%@@%8x##@@%WW%@%#WMM888xx8%@@@@@%@8                                          
+                                         +@@@@@@%8oxxx88888MWW#M#@@@MW%%WM8xx88MW###%%##W#%#######WWM888xxxx8#@@@@@@%;                                          
+                                         ,@@@@@@#xooxxx88M#%#xx##%%%W##WM8xo+ox8MWW#########W##WWWM8xxooooxxxW%@@@@#M.                                          
+                                          #@@@@@#ooooxx8MW##WM8MWWW##WM8xxo+;+oox8MWWWWWW######WMM8xo++ooooxoM%@@@#xxo                                          
+                                          8@%%@%Woooxooxxxx88888MWWWMxxooo+;;+o+oox8MMMMM888888xxo++;:;+ooooo8%%%#MMMW;                                         
+                                          ;@@@%%Woooooooooxx88MM88xoooooo+++++oooooo8MWM88xxxxoooo++++ooooooox%%#MMMWWo                                         
+                                           #@@%%Woooooo+++ooooo+o+++oooo+;;++ooxxxxxoo8WM88xxxxxxxxxooooooooooWWMMMWW#o                                         
+                                           #@%@%Moooooo++;;;;++ooooxxo++++++ooxx88888xxMWM888xxxxxxxxxxxxoooooMWMMMW#W+                                         
+                                          ,##W%%Mooooo+++;;+++ooxxx88oooxxxoxxxx8W##WMMWWWM88888xxxxxxxxxxxooo8WMM8M#M.                                         
+                                          :MWW#%Moooo+++;;+++ooxx8M88x8W#WM88MMW%@@@%##WWMMM888888888888xxxxox88WM8MW:                                          
+                                           8W8M%Moooo+++;;++ooxx8MM8xxxWW##%%%%%@@@@@@%##WWWMM888888888888xxxxMMWW8M+                                           
+                                           xW8oMMooooo+++++ooxx8M88xx8M###WW#WWW##%%%%%%%%%%%WMMMM88888888xxx8MWWM8x                                            
+                                           :MMoxMxooooooooooxx8MMMWWWWWWM8x888MMWW########%@@@WMMMMM8MMM88xxx8M8xx8;                                            
+                                            oMox8xoooooooooxx88W##%#MMWWMMMMMMWWWWWW########%@%MMMMMMMMM888xxMMxx8x                                             
+                                             xx8MxooooooxxxxxxM###%WMMM88xxx888888M8MMW#####%@%MMMMMMMMMM8xx8M88oo,                                             
+                                             .x8Mxxoooxxxxxxx8W##%%Mxxoooxxxxxx888MMMMWWWWWW#%#MMMMMMMM888x88M8M8x,                                             
+                                              ;xMM8oooxxxxxxx8WWWMxxxxxxxx888888MMMMMMMMMMWWWWMMMMMMMM88888888oxx+                                              
+                                               xMM8ooooxxxxooxMM8xoooooxx8888MMMMMMMMMMMMMWWWMMMM8888888888888,                                                 
+                                               o88xxoooooooooxx88xxxxoxx88888MMMMMMMMMMWWMWWWMMMMM88888888M88o                                                  
+                                              .x8Mxxoooooooooox8xxxxoooooxxx88888888MMMMMMWWWMMMMM88888MM8888,                                                  
+                                               ,;xxxooooooooooxxxxoooooooooxx8xxxxxx8888MMMWWMMMMMMMM8MMM888o                                                   
+                                                  xxxooooooooooxxooooooooooxxxxxxxx8888MMMMMMMMMMMMMMMMMM88x.                                                   
+                                                  :xxxxoooxxxxooooooooooooxxxxxxx88MMMMMMMMMMMMMMMMMMMMMM88:                                                    
+                                                   :8xxxxxxxxxxxxooxxooooxxxxxx888MWWWWWWMWWWWMMMMMMMMMMM8x                                                     
+                                                    :xxxxxxxxxxxxxx8xxxxxx8888x888MMWWWWWWWWWWWMMMMMMMMM88o                                                     
+                                                     .x888888888888M88x8888888888MMMWWWWWWWWWWWWMMMMMMMMM8o                                                     
+                                                       ;8888888888MMM888888888888MMMMMWWWWWWWWWWWWMMMMMMM8o                                                     
+                                                        .8MMM88888MMMM8888MMMMMMMMMMMMMWWWWWWWWWWWWWWWWMM8+                                                     
+                                                         +8MMMM88888888888MMMMMMMMMMMMMWWWW#####WWWWWWWMM8+                                                     
+                                                         ,88MMMMM8888888888MMMMMMMMMMMWW########WWWWWWWMM8o                                                     
+                                                          x88MMMMMMMMMMMMMMMMMMWWWWWW##########WWWWWWWWMM8x,                                                    
+                                                          xx888MMMMMMMMMWWWWWWWWWWWW#######WWWWWWWWWWWWM88x,                                                    
+                                                          xxx8888888888MMMMMMMWWWWWWWWWWWWWWWWWWWWWWWWMM88+                                                     
+                                                          xxxx88888888888888MMMMWWWWWWWWWWWWWWWWWWWWWMMMM8,    ..                                               
+                                                          x8xxxxx888888888888MMMWWWWWWWWWWWWWWWWWWWWWMMMM;.  . .,                                               
+                                                          x88xxxxxxxxxxx88888MMWWWWWWWWWWWWWWWWWWWMMWMMWo..  .. . .                                             
+                                                         ,x888xxxxxxxxxxxx8888MMMWWWWWWWWWWWWWWWWWMWWWWx..  .......                                             
+                                                        ;M8x888xxxxxxxxxxx8888MMMMMMWWWWWWWWWMMMMMMMWW8. .  ...,,.:  ..                                         
+                                                       :8#Mxxxxxxxxxxxxxxx88888MMMMMMWWWWWWMMMMMMMWWWM, .  .......;   .                                         
+                                                      .+M%#xxx8xxxxxxxxxxxxx8888MMMMMMMMMMMMMMMMMMWWM:.,.  . ....:+....                                         
+                                                      ,oW%#8xxxxxxxxxxxxxxx8888MMMMMMMMMMMMMMMMMMMMW;..,  .......;; ,;,.                                        
+                                                      :xW%%88xxxxxxxxxxxxxxx888888888888888MMMMMMMW+..,. .,..,...+: :+;..:                                      
+                                                      :x#%@M88xxxxxxxxxxxxxxxxxx88888888888MMMMMMWo.,,, .,.     .+,.;+;.,;,:.                                   
+                                                      .o#@@W888xxxxxxxxxxxxxxxx8888888888888MMMMWx..... ..     .:o.,;+;.;:.::,.                                 
+                                                      .;W@@%M888xxxxxxxxxxxxx88888888888888MMMMW8. .,,  .   .,,,++ ;++:.+,,::,..                                
+                                                 ,     ,8@@%#WM888xx888xxxxx88888888888888MMMMMx. ,:,. . ..,,:,,o:.+++,:+.,,,...                                
+                                                .      .o@@@%WWM88888888xx8888888888888888MMM8; .:;:,..,,::::, ,o.,++;.++.,,,...               .                
+                                                .      .+M@@%##WMM88888xxx8888888888888888MMo. .::::,.::::,,.  ;; ;++:,o:.,,,...              ..                
+                                               .        ;o%@%%###WM888xxxxxxxxx888888888888+. .,,,,. .,..      +:.+++,:o,.::,,..              ,.       .:..     
+                                                  .     :+8@%%#WWWWWM8888xxxxxxxxxx888888x+  ......   ..    . ,o.:++;.++.,::,,.              .,        :,       
+                                                 ..     .;+#%##WMMMMMM888xxxxxxxxxxxxxxxxo. .,.. ..  .....    ;+ +++:.o;.,::,,.              ,,       :;..   .+.
+                                                 :       :;oW#WWM888888xxxxooooxxxxxxxxxo.  .  .,.. .,..      +:.o++,,x:.,::,,.              :,.     .;:..   ;o:
+                                                 :       ,;+x#WWM8xxxxxxxoooooooooxxxxo.  .  .,:,,.       ...:o,;o+;.;o,.,:,,..             .:,.     :;:..  ,x:,
+                                                :,       .:;+8WWM8xxxxxxxooo++oooooo;,..:+oxx:.,,.      ,::,,o+:o+;:.+o..,:,,.            . .:,.     ;+,.. .+o,:
+               ,                                ;       .,,:+o8WM8xxxxxxxxooo+++o+:..:+ooox8M8+,.     .,:::,+x:o+;;,.o;.,,,,,.              ,:,     .+;,. .:x;,:
+              ,,                                ;     ,o8M::+++MMMxxxxxxxxxoo+o+: .:++oooox88oxx+;+o:.,::,,;x:+o;;:.,x:.,,,,,.             .::,     :o;...:oo,::
+              ;      .                         ,,    ,#W8M+ ,,,;xM8xxxxxxxoooo+,.:;+ooooooxxo+oox8#@@W;,:::x;:+;;:,.:o,.,,,,..             .::,     ;+:..,+x;,:.
+             ,;      .     .    .              :.   ,##Mx8x+:,,,,;x8xxxxxxxx+,,:+ooooo+o++o;;+o+xM@@@@%x,:x+:;:::,. ;o.,,,,,.              ,:,.    .++:..;x+,:: 
